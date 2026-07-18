@@ -34,6 +34,12 @@ h1{
 }
 
 body{
-    font-family:'Comic Sans MS', cursive; 
+    font-family:'Comic Sans Web',
+  'Comic Sans MS',
+  'Marker Felt',
+  'Trebuchet MS',
+  Arial,
+  sans-serif;
+    
     background-color: rgb(143, 3, 3);
 }
