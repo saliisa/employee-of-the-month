@@ -1,1 +1,1 @@
-# [ Employee of the Month ](https://saliisa.github.io/employee_of_the_month/)
+# [ Employee of the Month ](https://saliisa.github.io/employee-of-the-month/)
